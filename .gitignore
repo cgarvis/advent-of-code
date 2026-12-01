@@ -8,3 +8,7 @@ erl_crash.dump
 *.beam
 /config/*.secret.exs
 .elixir_ls/
+.env
+
+# AoC asks that puzzle inputs not be published
+/2026/inputs/
